@@ -79,3 +79,79 @@ export function pushLeadEvent({ email, phone }) {
     attribution: getAttribution(),
   });
 }
+
+const SESSION_KEY = "rf_session_v1";
+
+// Persistent per-browser session token so multiple tel: taps (and the
+// calls they cause) can be grouped on the SaaS side.
+export function getSessionToken() {
+  if (typeof window === "undefined") return null;
+  try {
+    let token = window.localStorage.getItem(SESSION_KEY);
+    if (!token) {
+      token = Array.from(window.crypto.getRandomValues(new Uint8Array(16)))
+        .map((b) => b.toString(16).padStart(2, "0"))
+        .join("");
+      window.localStorage.setItem(SESSION_KEY, token);
+    }
+    return token;
+  } catch {
+    return null;
+  }
+}
+
+const CALL_CLICK_API_BASE =
+  process.env.NEXT_PUBLIC_WEHOWARE_API_BASE || "https://www.app.wehoware.ca";
+const CALL_CLICK_CLIENT_ID =
+  process.env.NEXT_PUBLIC_WEHOWARE_CLIENT_ID || "fce75c6e-733c-4f25-a0dd-bf067cdb6bcb";
+
+function reportCallClick(anchor) {
+  const payload = JSON.stringify({
+    client_id: CALL_CLICK_CLIENT_ID,
+    clicked_at: new Date().toISOString(),
+    href: anchor.getAttribute("href") || null,
+    landing_page: window.location.pathname,
+    referrer: document.referrer || null,
+    session_token: getSessionToken(),
+    attribution: getAttribution(),
+  });
+  const url = `${CALL_CLICK_API_BASE}/api/public/call-clicks`;
+  try {
+    if (navigator.sendBeacon && navigator.sendBeacon(url, payload)) return;
+  } catch {
+    // fall through to fetch
+  }
+  try {
+    fetch(url, { method: "POST", body: payload, keepalive: true }).catch(() => {});
+  } catch {
+    // Tracking is best-effort — never block the call.
+  }
+}
+
+// Delegated listener: any tap on a tel: link reports a call-intent click
+// (SaaS ingest + Meta pixel Contact + GTM dataLayer event). Mounted once
+// from <AttributionTracker /> in the root layout.
+export function initCallClickTracking() {
+  if (typeof document === "undefined") return;
+  document.addEventListener("click", (event) => {
+    const anchor = event.target?.closest?.('a[href^="tel:"]');
+    if (!anchor) return;
+
+    try {
+      window.fbq?.("track", "Contact");
+    } catch {
+      // ignore
+    }
+    try {
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({
+        event: "call_click",
+        attribution: getAttribution(),
+        landing_page: window.location.pathname,
+      });
+    } catch {
+      // ignore
+    }
+    reportCallClick(anchor);
+  });
+}

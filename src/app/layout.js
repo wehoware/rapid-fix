@@ -1,6 +1,7 @@
 import Script from "next/script";
 import BootstrapInit from "@/helper/BootstrapInit";
 import Animation from "@/helper/Animation";
+import AttributionTracker from "@/helper/AttributionTracker";
 import { ServicesProvider } from "@/context/ServicesContext";
 import "./font.css";
 import "./globals.scss";
@@ -89,6 +90,7 @@ export default function RootLayout({ children }) {
         </Script>
         <BootstrapInit />
         <Animation />
+        <AttributionTracker />
         <ServicesProvider>
           {children}
         </ServicesProvider>
