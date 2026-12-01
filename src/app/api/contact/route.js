@@ -254,6 +254,36 @@ async function createShopmonkeyLead({ name, email, phone, service, date, time, m
   return result;
 }
 
+// Forward the submission to the Wehoware SaaS lead-events ingest so it joins
+// calls, tel: clicks, and ShopMonkey orders in the unified leads dashboard.
+// Best-effort — errors are logged, never thrown into the customer flow.
+async function forwardLeadToWehoware({ name, email, phone, service, date, time, message, attribution, stage, vehicleDesc, requestType }) {
+  const base = process.env.API_BASE_URL;
+  const clientId = process.env.API_CLIENT_ID;
+  if (!base || !clientId) return;
+  const res = await fetch(`${base}/api/public/lead-events?clientId=${clientId}`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      submitted_at: new Date().toISOString(),
+      form_type: stage === 'lead' ? 'lead-partial' : requestType === 'appointment_request' ? 'contact' : 'quote',
+      name,
+      email,
+      phone,
+      service: service && service !== 'Choose' ? service : null,
+      preferred_date: date ? `${date}${time ? ` ${time}` : ''}` : null,
+      message: message || null,
+      vehicle_summary: vehicleDesc || null,
+      landing_page: attribution?.landingPage || null,
+      referrer: attribution?.referrer || null,
+      attribution: attribution || {},
+    }),
+  });
+  if (!res.ok) {
+    console.error(`Wehoware lead forward failed (${res.status})`);
+  }
+}
+
 export async function POST(req) {
   try {
     const body = await req.json();
@@ -340,11 +370,13 @@ export async function POST(req) {
       `,
     };
 
-    // Send notification email + push the lead into Shopmonkey in parallel.
-    // Email is the source of truth; Shopmonkey failure never blocks the lead.
-    const [emailResult, shopmonkeyResult] = await Promise.allSettled([
+    // Send notification email + push the lead into Shopmonkey + forward to the
+    // Wehoware SaaS in parallel. Email is the source of truth; Shopmonkey and
+    // the SaaS forward never block the lead.
+    const [emailResult, shopmonkeyResult, wehowareResult] = await Promise.allSettled([
       transporter.sendMail(mailOptions),
       createShopmonkeyLead({ name, email, phone, service, date, time, message, attribution, stage, vehicle }),
+      forwardLeadToWehoware({ name, email, phone, service, date, time, message, attribution, stage, vehicleDesc, requestType: body.type }),
     ]);
 
     if (emailResult.status === 'rejected') {
