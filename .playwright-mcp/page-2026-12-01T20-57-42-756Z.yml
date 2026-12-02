@@ -1,0 +1,773 @@
+- generic [active] [ref=f2e1]:
+  - main [ref=f2e2]:
+    - generic [ref=f2e4]:
+      - generic [ref=f2e5]:
+        - link "Wehoware Wehoware" [ref=f2e7] [cursor=pointer]:
+          - /url: /admin
+          - img "Wehoware" [ref=f2e8]
+          - generic [ref=f2e9]: Wehoware
+        - navigation [ref=f2e13]:
+          - link "Dashboard" [ref=f2e14] [cursor=pointer]:
+            - /url: /admin
+          - link "AI Chat" [ref=f2e21] [cursor=pointer]:
+            - /url: /admin/ai-chat
+          - link "Clients" [ref=f2e25] [cursor=pointer]:
+            - /url: /admin/clients
+          - link "Users" [ref=f2e30] [cursor=pointer]:
+            - /url: /admin/users
+          - link "Calls" [ref=f2e37] [cursor=pointer]:
+            - /url: /admin/calls
+          - button "Tasks" [ref=f2e44] [cursor=pointer]
+          - button "Inventory" [ref=f2e52] [cursor=pointer]
+          - button "Accounting" [ref=f2e61] [cursor=pointer]
+          - button "Social Media" [ref=f2e68] [cursor=pointer]
+          - link "Appointments" [ref=f2e78] [cursor=pointer]:
+            - /url: /admin/appointments
+          - link "Notifications" [ref=f2e82] [cursor=pointer]:
+            - /url: /admin/notifications
+          - link "Services" [ref=f2e87] [cursor=pointer]:
+            - /url: /admin/services
+          - link "Blogs" [ref=f2e92] [cursor=pointer]:
+            - /url: /admin/blogs
+          - link "SEO" [ref=f2e97] [cursor=pointer]:
+            - /url: /admin/seo
+          - button "CRM" [ref=f2e103] [cursor=pointer]
+          - link "Integrations" [ref=f2e112] [cursor=pointer]:
+            - /url: /admin/integrations
+          - link "Forms" [ref=f2e117] [cursor=pointer]:
+            - /url: /admin/forms
+          - link "Reports" [ref=f2e121] [cursor=pointer]:
+            - /url: /admin/reports
+          - link "Settings" [ref=f2e124] [cursor=pointer]:
+            - /url: /admin/settings
+        - button "Logout" [ref=f2e130] [cursor=pointer]
+      - generic [ref=f2e135]:
+        - generic [ref=f2e138]:
+          - generic [ref=f2e139]:
+            - button "Rapid Fix Auto & Diesel Service" [ref=f2e141] [cursor=pointer]
+            - button "Tools" [ref=f2e146] [cursor=pointer]
+            - button "Team" [ref=f2e150] [cursor=pointer]
+          - generic [ref=f2e156]:
+            - button "Notifications" [ref=f2e157] [cursor=pointer]
+            - button "AS AKHIL client (client)" [ref=f2e161] [cursor=pointer]:
+              - generic [ref=f2e162]: AS
+              - generic [ref=f2e164]:
+                - generic [ref=f2e165]: AKHIL
+                - generic [ref=f2e166]: client (client)
+        - main [ref=f2e169]:
+          - generic [ref=f2e171]:
+            - generic [ref=f2e174]:
+              - heading "Leads & Calls" [level=1] [ref=f2e175]
+              - paragraph [ref=f2e176]: "Every lead in one feed — calls, form submissions, tel: clicks, attribution, and ShopMonkey revenue"
+            - generic [ref=f2e177]:
+              - generic [ref=f2e178]:
+                - generic [ref=f2e179]:
+                  - button "Today" [ref=f2e180] [cursor=pointer]
+                  - button "7 days" [ref=f2e181] [cursor=pointer]
+                  - button "30 days" [ref=f2e182] [cursor=pointer]
+                  - button "90 days" [ref=f2e183] [cursor=pointer]
+                  - button "1 year" [ref=f2e184] [cursor=pointer]
+                - generic [ref=f2e185]:
+                  - textbox [ref=f2e186]
+                  - generic [ref=f2e187]: →
+                  - textbox [ref=f2e188]
+                - generic [ref=f2e189]:
+                  - button "Refresh" [ref=f2e190] [cursor=pointer]
+                  - button "Syncing…" [disabled]
+              - generic [ref=f2e201]:
+                - combobox [ref=f2e202] [cursor=pointer]:
+                  - generic: All leads
+                - combobox [ref=f2e205] [cursor=pointer]:
+                  - generic: Inbound
+                - combobox [ref=f2e208] [cursor=pointer]:
+                  - generic: All results
+                - combobox [ref=f2e211] [cursor=pointer]:
+                  - generic: All sources
+                - combobox [ref=f2e214] [cursor=pointer]:
+                  - generic: All stages
+                - textbox "Search name, phone, email" [ref=f2e218]
+            - generic [ref=f2e219]:
+              - generic [ref=f2e220]:
+                - heading "Leads" [level=3] [ref=f2e222]
+                - generic [ref=f2e228]: "105"
+              - generic [ref=f2e230]:
+                - heading "Calls" [level=3] [ref=f2e232]
+                - generic [ref=f2e237]: "104"
+              - generic [ref=f2e239]:
+                - heading "Forms" [level=3] [ref=f2e241]
+                - generic [ref=f2e245]: "1"
+              - generic [ref=f2e247]:
+                - heading "Tel Clicks" [level=3] [ref=f2e249]
+                - generic [ref=f2e256]: "7"
+              - generic [ref=f2e258]:
+                - heading "Missed" [level=3] [ref=f2e260]
+                - generic [ref=f2e265]: "0"
+              - generic [ref=f2e267]:
+                - heading "Converted" [level=3] [ref=f2e269]
+                - generic [ref=f2e273]: "0"
+              - generic [ref=f2e275]:
+                - heading "Collected" [level=3] [ref=f2e277]
+                - generic [ref=f2e281]: $0
+              - generic [ref=f2e283]:
+                - heading "Pipeline" [level=3] [ref=f2e285]
+                - generic [ref=f2e288]: $0
+            - generic [ref=f2e290]:
+              - generic [ref=f2e291]:
+                - heading "Leads per day" [level=3] [ref=f2e293]
+                - img [ref=f2e297]:
+                  - generic [ref=f2e301]:
+                    - generic [ref=f2e302]: 11-20
+                    - generic [ref=f2e304]: 11-23
+                    - generic [ref=f2e306]: 11-24
+                    - generic [ref=f2e308]: 11-25
+                    - generic [ref=f2e310]: 11-26
+                    - generic [ref=f2e312]: 11-27
+                    - generic [ref=f2e314]: 11-28
+                    - generic [ref=f2e316]: 11-29
+                    - generic [ref=f2e318]: 11-30
+                    - generic [ref=f2e320]: 12-01
+                  - generic [ref=f2e323]:
+                    - generic [ref=f2e324]: "0"
+                    - generic [ref=f2e326]: "4"
+                    - generic [ref=f2e328]: "8"
+                    - generic [ref=f2e330]: "12"
+                    - generic [ref=f2e332]: "16"
+              - generic [ref=f2e362]:
+                - heading "Leads by source" [level=3] [ref=f2e364]
+                - img [ref=f2e368]:
+                  - generic [ref=f2e372]:
+                    - generic [ref=f2e373]: "0"
+                    - generic [ref=f2e375]: "30"
+                    - generic [ref=f2e377]: "60"
+                    - generic [ref=f2e379]: "90"
+                    - generic [ref=f2e381]: "120"
+                  - generic [ref=f2e384]:
+                    - generic [ref=f2e385]: Offline / GBP
+                    - generic [ref=f2e387]: Google Ads
+                    - generic [ref=f2e389]: Direct
+            - generic [ref=f2e400]:
+              - generic [ref=f2e401]:
+                - heading "Lead feed" [level=3] [ref=f2e402]
+                - generic [ref=f2e403]:
+                  - button "CSV" [ref=f2e404] [cursor=pointer]
+                  - combobox [ref=f2e408] [cursor=pointer]:
+                    - generic: 50 / page
+              - generic [ref=f2e411]:
+                - table [ref=f2e413]:
+                  - rowgroup [ref=f2e414]:
+                    - row [ref=f2e415]:
+                      - columnheader [ref=f2e416]
+                      - columnheader "Type" [ref=f2e417]
+                      - columnheader "Time" [ref=f2e418]
+                      - columnheader "Contact" [ref=f2e419]
+                      - columnheader "Detail" [ref=f2e420]
+                      - columnheader "Source" [ref=f2e421]
+                      - columnheader "Campaign" [ref=f2e422]
+                      - columnheader "Revenue" [ref=f2e423]
+                      - columnheader "Status" [ref=f2e424]
+                  - rowgroup [ref=f2e425]:
+                    - row [ref=f2e426] [cursor=pointer]:
+                      - cell [ref=f2e427]
+                      - cell "Form" [ref=f2e430]
+                      - cell "Dec 1, 3:23 PM" [ref=f2e435]
+                      - cell "TEST Lead rapidfixtestlead@gmail.com" [ref=f2e436]:
+                        - generic [ref=f2e437]: TEST Lead
+                        - generic [ref=f2e438]: rapidfixtestlead@gmail.com
+                      - cell "Partial lead" [ref=f2e439]
+                      - cell "Direct" [ref=f2e441]
+                      - cell "—" [ref=f2e443]
+                      - cell "—" [ref=f2e444]
+                      - cell "—" [ref=f2e445]
+                    - row [ref=f2e446] [cursor=pointer]:
+                      - cell [ref=f2e447]
+                      - cell "Call" [ref=f2e450]
+                      - cell "Dec 1, 12:29 PM" [ref=f2e456]
+                      - cell "SAI TEJA VANGAP +17059882449" [ref=f2e457]:
+                        - generic [ref=f2e458]: SAI TEJA VANGAP
+                        - generic [ref=f2e459]: "+17059882449"
+                      - cell "In · 5m 55s · Accepted" [ref=f2e460]
+                      - cell "Offline / GBP" [ref=f2e462]
+                      - cell "—" [ref=f2e464]
+                      - cell "—" [ref=f2e465]
+                      - cell "Qualified" [ref=f2e466]
+                    - row [ref=f2e467] [cursor=pointer]:
+                      - cell [ref=f2e468]
+                      - cell "Call" [ref=f2e471]
+                      - cell "Dec 1, 12:28 PM" [ref=f2e477]
+                      - cell "SAI TEJA VANGAP +17059882449" [ref=f2e478]:
+                        - generic [ref=f2e479]: SAI TEJA VANGAP
+                        - generic [ref=f2e480]: "+17059882449"
+                      - cell "In · 6m 34s · Accepted" [ref=f2e481]
+                      - cell "Offline / GBP" [ref=f2e483]
+                      - cell "—" [ref=f2e485]
+                      - cell "—" [ref=f2e486]
+                      - cell "Qualified" [ref=f2e487]
+                    - row [ref=f2e488] [cursor=pointer]:
+                      - cell [ref=f2e489]
+                      - cell "Call" [ref=f2e492]
+                      - cell "Dec 1, 11:59 AM" [ref=f2e498]
+                      - cell "VAGANS INC +14164738472" [ref=f2e499]:
+                        - generic [ref=f2e500]: VAGANS INC
+                        - generic [ref=f2e501]: "+14164738472"
+                      - cell "In · 42s · Accepted" [ref=f2e502]
+                      - cell "Google Ads" [ref=f2e504]
+                      - cell "24326125160" [ref=f2e506]
+                      - cell "—" [ref=f2e507]
+                      - cell "—" [ref=f2e508]
+                    - row [ref=f2e509] [cursor=pointer]:
+                      - cell [ref=f2e510]
+                      - cell "Call" [ref=f2e513]
+                      - cell "Dec 1, 11:58 AM" [ref=f2e519]
+                      - cell "CHANDRAKUMAR RA +16472954644" [ref=f2e520]:
+                        - generic [ref=f2e521]: CHANDRAKUMAR RA
+                        - generic [ref=f2e522]: "+16472954644"
+                      - cell "In · 41s · Accepted" [ref=f2e523]
+                      - cell "Google Ads" [ref=f2e525]
+                      - cell "24326125160" [ref=f2e527]
+                      - cell "—" [ref=f2e528]
+                      - cell "—" [ref=f2e529]
+                    - row [ref=f2e530] [cursor=pointer]:
+                      - cell [ref=f2e531]
+                      - cell "Call" [ref=f2e534]
+                      - cell "Dec 1, 10:57 AM" [ref=f2e540]
+                      - cell "MONTREAL QC +15145755569" [ref=f2e541]:
+                        - generic [ref=f2e542]: MONTREAL QC
+                        - generic [ref=f2e543]: "+15145755569"
+                      - cell "In · 3m 42s · Accepted" [ref=f2e544]
+                      - cell "Offline / GBP" [ref=f2e546]
+                      - cell "—" [ref=f2e548]
+                      - cell "—" [ref=f2e549]
+                      - cell "Qualified" [ref=f2e550]
+                    - row [ref=f2e551] [cursor=pointer]:
+                      - cell [ref=f2e552]
+                      - cell "Call" [ref=f2e555]
+                      - cell "Nov 30, 8:21 AM" [ref=f2e561]
+                      - cell "SHUBHAM SHARMA - Fwd Rapid Fix Auto And Diesel Service, Ext. 111 +16475408828" [ref=f2e562]:
+                        - generic [ref=f2e563]: SHUBHAM SHARMA - Fwd Rapid Fix Auto And Diesel Service, Ext. 111
+                        - generic [ref=f2e564]: "+16475408828"
+                      - cell "In · 34s · Accepted" [ref=f2e565]
+                      - cell "Offline / GBP" [ref=f2e567]
+                      - cell "—" [ref=f2e569]
+                      - cell "—" [ref=f2e570]
+                      - cell "—" [ref=f2e571]
+                    - row [ref=f2e572] [cursor=pointer]:
+                      - cell [ref=f2e573]
+                      - cell "Call" [ref=f2e576]
+                      - cell "Nov 29, 10:38 AM" [ref=f2e582]
+                      - cell "SUDBURY ON +17059880883" [ref=f2e583]:
+                        - generic [ref=f2e584]: SUDBURY ON
+                        - generic [ref=f2e585]: "+17059880883"
+                      - cell "In · 40s · Accepted" [ref=f2e586]
+                      - cell "Offline / GBP" [ref=f2e588]
+                      - cell "—" [ref=f2e590]
+                      - cell "—" [ref=f2e591]
+                      - cell "—" [ref=f2e592]
+                    - row [ref=f2e593] [cursor=pointer]:
+                      - cell [ref=f2e594]
+                      - cell "Call" [ref=f2e597]
+                      - cell "Nov 29, 8:58 AM" [ref=f2e603]
+                      - cell "SUDBURY ON +17059880883" [ref=f2e604]:
+                        - generic [ref=f2e605]: SUDBURY ON
+                        - generic [ref=f2e606]: "+17059880883"
+                      - cell "In · 1m 10s · Accepted" [ref=f2e607]
+                      - cell "Offline / GBP" [ref=f2e609]
+                      - cell "—" [ref=f2e611]
+                      - cell "—" [ref=f2e612]
+                      - cell "Qualified" [ref=f2e613]
+                    - row [ref=f2e614] [cursor=pointer]:
+                      - cell [ref=f2e615]
+                      - cell "Call" [ref=f2e618]
+                      - cell "Nov 29, 8:08 AM" [ref=f2e624]
+                      - cell "SUDBURY ON +17059880883" [ref=f2e625]:
+                        - generic [ref=f2e626]: SUDBURY ON
+                        - generic [ref=f2e627]: "+17059880883"
+                      - cell "In · 29s · Accepted" [ref=f2e628]
+                      - cell "Offline / GBP" [ref=f2e630]
+                      - cell "—" [ref=f2e632]
+                      - cell "—" [ref=f2e633]
+                      - cell "—" [ref=f2e634]
+                    - row [ref=f2e635] [cursor=pointer]:
+                      - cell [ref=f2e636]
+                      - cell "Call" [ref=f2e639]
+                      - cell "Nov 28, 2:44 PM" [ref=f2e645]
+                      - cell "SUDBURY ON +17059880883" [ref=f2e646]:
+                        - generic [ref=f2e647]: SUDBURY ON
+                        - generic [ref=f2e648]: "+17059880883"
+                      - cell "In · 1m 0s · Accepted" [ref=f2e649]
+                      - cell "Offline / GBP" [ref=f2e651]
+                      - cell "—" [ref=f2e653]
+                      - cell "—" [ref=f2e654]
+                      - cell "Qualified" [ref=f2e655]
+                    - row [ref=f2e656] [cursor=pointer]:
+                      - cell [ref=f2e657]
+                      - cell "Call" [ref=f2e660]
+                      - cell "Nov 28, 2:10 PM" [ref=f2e666]
+                      - cell "SHUBHAM SHARMA +14375182121" [ref=f2e667]:
+                        - generic [ref=f2e668]: SHUBHAM SHARMA
+                        - generic [ref=f2e669]: "+14375182121"
+                      - cell "In · 1m 47s · Accepted" [ref=f2e670]
+                      - cell "Offline / GBP" [ref=f2e672]
+                      - cell "—" [ref=f2e674]
+                      - cell "—" [ref=f2e675]
+                      - cell "Qualified" [ref=f2e676]
+                    - row [ref=f2e677] [cursor=pointer]:
+                      - cell [ref=f2e678]
+                      - cell "Call" [ref=f2e681]
+                      - cell "Nov 28, 1:57 PM" [ref=f2e687]
+                      - cell "SHUBHAM SHARMA +14375182121" [ref=f2e688]:
+                        - generic [ref=f2e689]: SHUBHAM SHARMA
+                        - generic [ref=f2e690]: "+14375182121"
+                      - cell "In · 3m 9s · Accepted" [ref=f2e691]
+                      - cell "Offline / GBP" [ref=f2e693]
+                      - cell "—" [ref=f2e695]
+                      - cell "—" [ref=f2e696]
+                      - cell "Qualified" [ref=f2e697]
+                    - row [ref=f2e698] [cursor=pointer]:
+                      - cell [ref=f2e699]
+                      - cell "Call" [ref=f2e702]
+                      - cell "Nov 28, 1:31 PM" [ref=f2e708]
+                      - cell "+14372619982 +14372619982" [ref=f2e709]:
+                        - generic [ref=f2e710]: "+14372619982"
+                        - generic [ref=f2e711]: "+14372619982"
+                      - cell "In · 56s · Accepted" [ref=f2e712]
+                      - cell "Offline / GBP" [ref=f2e714]
+                      - cell "—" [ref=f2e716]
+                      - cell "—" [ref=f2e717]
+                      - cell "—" [ref=f2e718]
+                    - row [ref=f2e719] [cursor=pointer]:
+                      - cell [ref=f2e720]
+                      - cell "Call" [ref=f2e723]
+                      - cell "Nov 28, 1:23 PM" [ref=f2e729]
+                      - cell "+14372619982 +14372619982" [ref=f2e730]:
+                        - generic [ref=f2e731]: "+14372619982"
+                        - generic [ref=f2e732]: "+14372619982"
+                      - cell "In · 1m 18s · Accepted" [ref=f2e733]
+                      - cell "Offline / GBP" [ref=f2e735]
+                      - cell "—" [ref=f2e737]
+                      - cell "—" [ref=f2e738]
+                      - cell "Qualified" [ref=f2e739]
+                    - row [ref=f2e740] [cursor=pointer]:
+                      - cell [ref=f2e741]
+                      - cell "Call" [ref=f2e744]
+                      - cell "Nov 28, 12:44 PM" [ref=f2e750]
+                      - cell "SHUBHAM SHARMA +14375182121" [ref=f2e751]:
+                        - generic [ref=f2e752]: SHUBHAM SHARMA
+                        - generic [ref=f2e753]: "+14375182121"
+                      - cell "In · 1m 16s · Accepted" [ref=f2e754]
+                      - cell "Offline / GBP" [ref=f2e756]
+                      - cell "—" [ref=f2e758]
+                      - cell "—" [ref=f2e759]
+                      - cell "Qualified" [ref=f2e760]
+                    - row [ref=f2e761] [cursor=pointer]:
+                      - cell [ref=f2e762]
+                      - cell "Call" [ref=f2e765]
+                      - cell "Nov 27, 7:08 PM" [ref=f2e771]
+                      - cell "SUDBURY ON +17059880883" [ref=f2e772]:
+                        - generic [ref=f2e773]: SUDBURY ON
+                        - generic [ref=f2e774]: "+17059880883"
+                      - cell "In · 2m 5s · Accepted" [ref=f2e775]
+                      - cell "Offline / GBP" [ref=f2e777]
+                      - cell "—" [ref=f2e779]
+                      - cell "—" [ref=f2e780]
+                      - cell "Qualified" [ref=f2e781]
+                    - row [ref=f2e782] [cursor=pointer]:
+                      - cell [ref=f2e783]
+                      - cell "Call" [ref=f2e786]
+                      - cell "Nov 27, 5:33 PM" [ref=f2e792]
+                      - cell "SUDBURY ON +17059880883" [ref=f2e793]:
+                        - generic [ref=f2e794]: SUDBURY ON
+                        - generic [ref=f2e795]: "+17059880883"
+                      - cell "In · 9m 51s · Accepted" [ref=f2e796]
+                      - cell "Offline / GBP" [ref=f2e798]
+                      - cell "—" [ref=f2e800]
+                      - cell "—" [ref=f2e801]
+                      - cell "Qualified" [ref=f2e802]
+                    - row [ref=f2e803] [cursor=pointer]:
+                      - cell [ref=f2e804]
+                      - cell "Call" [ref=f2e807]
+                      - cell "Nov 27, 4:56 PM" [ref=f2e813]
+                      - cell "SUDBURY ON +17059880883" [ref=f2e814]:
+                        - generic [ref=f2e815]: SUDBURY ON
+                        - generic [ref=f2e816]: "+17059880883"
+                      - cell "In · 2m 15s · Accepted" [ref=f2e817]
+                      - cell "Offline / GBP" [ref=f2e819]
+                      - cell "—" [ref=f2e821]
+                      - cell "—" [ref=f2e822]
+                      - cell "Qualified" [ref=f2e823]
+                    - row [ref=f2e824] [cursor=pointer]:
+                      - cell [ref=f2e825]
+                      - cell "Call" [ref=f2e828]
+                      - cell "Nov 27, 12:28 PM" [ref=f2e834]
+                      - cell "TORONTO ON +14168094490" [ref=f2e835]:
+                        - generic [ref=f2e836]: TORONTO ON
+                        - generic [ref=f2e837]: "+14168094490"
+                      - cell "In · 45s · Accepted" [ref=f2e838]
+                      - cell "Offline / GBP" [ref=f2e840]
+                      - cell "—" [ref=f2e842]
+                      - cell "—" [ref=f2e843]
+                      - cell "—" [ref=f2e844]
+                    - row [ref=f2e845] [cursor=pointer]:
+                      - cell [ref=f2e846]
+                      - cell "Call" [ref=f2e849]
+                      - cell "Nov 27, 11:55 AM" [ref=f2e855]
+                      - cell "TORONTO ON +16476217712" [ref=f2e856]:
+                        - generic [ref=f2e857]: TORONTO ON
+                        - generic [ref=f2e858]: "+16476217712"
+                      - cell "In · 4m 27s · Accepted" [ref=f2e859]
+                      - cell "Offline / GBP" [ref=f2e861]
+                      - cell "—" [ref=f2e863]
+                      - cell "—" [ref=f2e864]
+                      - cell "Qualified" [ref=f2e865]
+                    - row [ref=f2e866] [cursor=pointer]:
+                      - cell [ref=f2e867]
+                      - cell "Call" [ref=f2e870]
+                      - cell "Nov 27, 8:28 AM" [ref=f2e876]
+                      - cell "ENGLEHART ON +17059619124" [ref=f2e877]:
+                        - generic [ref=f2e878]: ENGLEHART ON
+                        - generic [ref=f2e879]: "+17059619124"
+                      - cell "In · 2m 1s · Accepted" [ref=f2e880]
+                      - cell "Offline / GBP" [ref=f2e882]
+                      - cell "—" [ref=f2e884]
+                      - cell "—" [ref=f2e885]
+                      - cell "Qualified" [ref=f2e886]
+                    - row [ref=f2e887] [cursor=pointer]:
+                      - cell [ref=f2e888]
+                      - cell "Call" [ref=f2e891]
+                      - cell "Nov 27, 6:15 AM" [ref=f2e897]
+                      - cell "BRAMPTON ON - Fwd Rapid Fix Auto And Diesel Service, Ext. 111 +12892333745" [ref=f2e898]:
+                        - generic [ref=f2e899]: BRAMPTON ON - Fwd Rapid Fix Auto And Diesel Service, Ext. 111
+                        - generic [ref=f2e900]: "+12892333745"
+                      - cell "In · 2m 10s · Accepted" [ref=f2e901]
+                      - cell "Offline / GBP" [ref=f2e903]
+                      - cell "—" [ref=f2e905]
+                      - cell "—" [ref=f2e906]
+                      - cell "Qualified" [ref=f2e907]
+                    - row [ref=f2e908] [cursor=pointer]:
+                      - cell [ref=f2e909]
+                      - cell "Call" [ref=f2e912]
+                      - cell "Nov 26, 6:14 PM" [ref=f2e918]
+                      - cell "ENGLEHART ON +17059617993" [ref=f2e919]:
+                        - generic [ref=f2e920]: ENGLEHART ON
+                        - generic [ref=f2e921]: "+17059617993"
+                      - cell "In · 1m 54s · Accepted" [ref=f2e922]
+                      - cell "Offline / GBP" [ref=f2e924]
+                      - cell "—" [ref=f2e926]
+                      - cell "—" [ref=f2e927]
+                      - cell "Qualified" [ref=f2e928]
+                    - row [ref=f2e929] [cursor=pointer]:
+                      - cell [ref=f2e930]
+                      - cell "Call" [ref=f2e933]
+                      - cell "Nov 26, 5:30 PM" [ref=f2e939]
+                      - cell "Rapidfix auto" [ref=f2e940]
+                      - cell "In · 7m 5s · Accepted" [ref=f2e942]
+                      - cell "Offline / GBP" [ref=f2e944]
+                      - cell "—" [ref=f2e946]
+                      - cell "—" [ref=f2e947]
+                      - cell "Qualified" [ref=f2e948]
+                    - row [ref=f2e949] [cursor=pointer]:
+                      - cell [ref=f2e950]
+                      - cell "Call" [ref=f2e953]
+                      - cell "Nov 26, 5:26 PM" [ref=f2e959]
+                      - cell "ENGLEHART ON +17059617993" [ref=f2e960]:
+                        - generic [ref=f2e961]: ENGLEHART ON
+                        - generic [ref=f2e962]: "+17059617993"
+                      - cell "In · 11m 6s · Accepted" [ref=f2e963]
+                      - cell "Offline / GBP" [ref=f2e965]
+                      - cell "—" [ref=f2e967]
+                      - cell "—" [ref=f2e968]
+                      - cell "Qualified" [ref=f2e969]
+                    - row [ref=f2e970] [cursor=pointer]:
+                      - cell [ref=f2e971]
+                      - cell "Call" [ref=f2e974]
+                      - cell "Nov 26, 4:11 PM" [ref=f2e980]
+                      - cell "SUDBURY ON +17059880883" [ref=f2e981]:
+                        - generic [ref=f2e982]: SUDBURY ON
+                        - generic [ref=f2e983]: "+17059880883"
+                      - cell "In · 1m 16s · Accepted" [ref=f2e984]
+                      - cell "Offline / GBP" [ref=f2e986]
+                      - cell "—" [ref=f2e988]
+                      - cell "—" [ref=f2e989]
+                      - cell "Qualified" [ref=f2e990]
+                    - row [ref=f2e991] [cursor=pointer]:
+                      - cell [ref=f2e992]
+                      - cell "Call" [ref=f2e995]
+                      - cell "Nov 26, 3:58 PM" [ref=f2e1001]
+                      - cell "TORONTO ON +14168372413" [ref=f2e1002]:
+                        - generic [ref=f2e1003]: TORONTO ON
+                        - generic [ref=f2e1004]: "+14168372413"
+                      - cell "In · 2m 41s · Accepted" [ref=f2e1005]
+                      - cell "Offline / GBP" [ref=f2e1007]
+                      - cell "—" [ref=f2e1009]
+                      - cell "—" [ref=f2e1010]
+                      - cell "Qualified" [ref=f2e1011]
+                    - row [ref=f2e1012] [cursor=pointer]:
+                      - cell [ref=f2e1013]
+                      - cell "Call" [ref=f2e1016]
+                      - cell "Nov 26, 2:53 PM" [ref=f2e1022]
+                      - cell "Google +16506949699" [ref=f2e1023]:
+                        - generic [ref=f2e1024]: Google
+                        - generic [ref=f2e1025]: "+16506949699"
+                      - cell "In · 1m 57s · Accepted" [ref=f2e1026]
+                      - cell "Offline / GBP" [ref=f2e1028]
+                      - cell "—" [ref=f2e1030]
+                      - cell "—" [ref=f2e1031]
+                      - cell "Qualified" [ref=f2e1032]
+                    - row [ref=f2e1033] [cursor=pointer]:
+                      - cell [ref=f2e1034]
+                      - cell "Call" [ref=f2e1037]
+                      - cell "Nov 26, 1:32 PM" [ref=f2e1043]
+                      - cell "SUDBURY ON +17059880883" [ref=f2e1044]:
+                        - generic [ref=f2e1045]: SUDBURY ON
+                        - generic [ref=f2e1046]: "+17059880883"
+                      - cell "In · 2m 12s · Accepted" [ref=f2e1047]
+                      - cell "Offline / GBP" [ref=f2e1049]
+                      - cell "—" [ref=f2e1051]
+                      - cell "—" [ref=f2e1052]
+                      - cell "Qualified" [ref=f2e1053]
+                    - row [ref=f2e1054] [cursor=pointer]:
+                      - cell [ref=f2e1055]
+                      - cell "Call" [ref=f2e1058]
+                      - cell "Nov 26, 1:05 PM" [ref=f2e1064]
+                      - cell "TORONTO ON +14162682694" [ref=f2e1065]:
+                        - generic [ref=f2e1066]: TORONTO ON
+                        - generic [ref=f2e1067]: "+14162682694"
+                      - cell "In · 2m 53s · Accepted" [ref=f2e1068]
+                      - cell "Offline / GBP" [ref=f2e1070]
+                      - cell "—" [ref=f2e1072]
+                      - cell "—" [ref=f2e1073]
+                      - cell "Qualified" [ref=f2e1074]
+                    - row [ref=f2e1075] [cursor=pointer]:
+                      - cell [ref=f2e1076]
+                      - cell "Call" [ref=f2e1079]
+                      - cell "Nov 26, 12:42 PM" [ref=f2e1085]
+                      - cell "SUDBURY ON +17059880883" [ref=f2e1086]:
+                        - generic [ref=f2e1087]: SUDBURY ON
+                        - generic [ref=f2e1088]: "+17059880883"
+                      - cell "In · 36s · Accepted" [ref=f2e1089]
+                      - cell "Offline / GBP" [ref=f2e1091]
+                      - cell "—" [ref=f2e1093]
+                      - cell "—" [ref=f2e1094]
+                      - cell "—" [ref=f2e1095]
+                    - row [ref=f2e1096] [cursor=pointer]:
+                      - cell [ref=f2e1097]
+                      - cell "Call" [ref=f2e1100]
+                      - cell "Nov 26, 12:26 PM" [ref=f2e1106]
+                      - cell "ENGLEHART ON +17059617993" [ref=f2e1107]:
+                        - generic [ref=f2e1108]: ENGLEHART ON
+                        - generic [ref=f2e1109]: "+17059617993"
+                      - cell "In · 1m 55s · Accepted" [ref=f2e1110]
+                      - cell "Offline / GBP" [ref=f2e1112]
+                      - cell "—" [ref=f2e1114]
+                      - cell "—" [ref=f2e1115]
+                      - cell "Qualified" [ref=f2e1116]
+                    - row [ref=f2e1117] [cursor=pointer]:
+                      - cell [ref=f2e1118]
+                      - cell "Call" [ref=f2e1121]
+                      - cell "Nov 26, 11:18 AM" [ref=f2e1127]
+                      - cell "SUDBURY ON +17059880883" [ref=f2e1128]:
+                        - generic [ref=f2e1129]: SUDBURY ON
+                        - generic [ref=f2e1130]: "+17059880883"
+                      - cell "In · 2m 59s · Accepted" [ref=f2e1131]
+                      - cell "Offline / GBP" [ref=f2e1133]
+                      - cell "—" [ref=f2e1135]
+                      - cell "—" [ref=f2e1136]
+                      - cell "Qualified" [ref=f2e1137]
+                    - row [ref=f2e1138] [cursor=pointer]:
+                      - cell [ref=f2e1139]
+                      - cell "Call" [ref=f2e1142]
+                      - cell "Nov 26, 9:58 AM" [ref=f2e1148]
+                      - cell "ENGLEHART ON +17059617993" [ref=f2e1149]:
+                        - generic [ref=f2e1150]: ENGLEHART ON
+                        - generic [ref=f2e1151]: "+17059617993"
+                      - cell "In · 51s · Accepted" [ref=f2e1152]
+                      - cell "Offline / GBP" [ref=f2e1154]
+                      - cell "—" [ref=f2e1156]
+                      - cell "—" [ref=f2e1157]
+                      - cell "—" [ref=f2e1158]
+                    - row [ref=f2e1159] [cursor=pointer]:
+                      - cell [ref=f2e1160]
+                      - cell "Call" [ref=f2e1163]
+                      - cell "Nov 26, 9:23 AM" [ref=f2e1169]
+                      - cell "ENGLEHART ON +17059617993" [ref=f2e1170]:
+                        - generic [ref=f2e1171]: ENGLEHART ON
+                        - generic [ref=f2e1172]: "+17059617993"
+                      - cell "In · 4m 8s · Accepted" [ref=f2e1173]
+                      - cell "Offline / GBP" [ref=f2e1175]
+                      - cell "—" [ref=f2e1177]
+                      - cell "—" [ref=f2e1178]
+                      - cell "Qualified" [ref=f2e1179]
+                    - row [ref=f2e1180] [cursor=pointer]:
+                      - cell [ref=f2e1181]
+                      - cell "Call" [ref=f2e1184]
+                      - cell "Nov 25, 3:10 PM" [ref=f2e1190]
+                      - cell "ADP +16783647908" [ref=f2e1191]:
+                        - generic [ref=f2e1192]: ADP
+                        - generic [ref=f2e1193]: "+16783647908"
+                      - cell "In · 1m 37s · Accepted" [ref=f2e1194]
+                      - cell "Offline / GBP" [ref=f2e1196]
+                      - cell "—" [ref=f2e1198]
+                      - cell "—" [ref=f2e1199]
+                      - cell "Qualified" [ref=f2e1200]
+                    - row [ref=f2e1201] [cursor=pointer]:
+                      - cell [ref=f2e1202]
+                      - cell "Call" [ref=f2e1205]
+                      - cell "Nov 25, 3:03 PM" [ref=f2e1211]
+                      - cell "TroubleShooters +14162919444" [ref=f2e1212]:
+                        - generic [ref=f2e1213]: TroubleShooters
+                        - generic [ref=f2e1214]: "+14162919444"
+                      - cell "In · 1m 25s · Accepted" [ref=f2e1215]
+                      - cell "Offline / GBP" [ref=f2e1217]
+                      - cell "—" [ref=f2e1219]
+                      - cell "—" [ref=f2e1220]
+                      - cell "Qualified" [ref=f2e1221]
+                    - row [ref=f2e1222] [cursor=pointer]:
+                      - cell [ref=f2e1223]
+                      - cell "Call" [ref=f2e1226]
+                      - cell "Nov 25, 2:42 PM" [ref=f2e1232]
+                      - cell "Rapid Fix Auto And Diesel Service" [ref=f2e1233]
+                      - cell "In · 44s · Accepted" [ref=f2e1235]
+                      - cell "Offline / GBP" [ref=f2e1237]
+                      - cell "—" [ref=f2e1239]
+                      - cell "—" [ref=f2e1240]
+                      - cell "—" [ref=f2e1241]
+                    - row [ref=f2e1242] [cursor=pointer]:
+                      - cell [ref=f2e1243]
+                      - cell "Call" [ref=f2e1246]
+                      - cell "Nov 25, 1:35 PM" [ref=f2e1252]
+                      - cell "Allied Express +14162888787" [ref=f2e1253]:
+                        - generic [ref=f2e1254]: Allied Express
+                        - generic [ref=f2e1255]: "+14162888787"
+                      - cell "In · 2m 12s · Accepted" [ref=f2e1256]
+                      - cell "Offline / GBP" [ref=f2e1258]
+                      - cell "—" [ref=f2e1260]
+                      - cell "—" [ref=f2e1261]
+                      - cell "Qualified" [ref=f2e1262]
+                    - row [ref=f2e1263] [cursor=pointer]:
+                      - cell [ref=f2e1264]
+                      - cell "Call" [ref=f2e1267]
+                      - cell "Nov 24, 7:43 PM" [ref=f2e1273]
+                      - cell "SUDBURY ON +17059880883" [ref=f2e1274]:
+                        - generic [ref=f2e1275]: SUDBURY ON
+                        - generic [ref=f2e1276]: "+17059880883"
+                      - cell "In · 2m 57s · Accepted" [ref=f2e1277]
+                      - cell "Offline / GBP" [ref=f2e1279]
+                      - cell "—" [ref=f2e1281]
+                      - cell "—" [ref=f2e1282]
+                      - cell "Qualified" [ref=f2e1283]
+                    - row [ref=f2e1284] [cursor=pointer]:
+                      - cell [ref=f2e1285]
+                      - cell "Call" [ref=f2e1288]
+                      - cell "Nov 24, 11:34 AM" [ref=f2e1294]
+                      - cell "HABITAMU AGIDEW - Fwd Rapid Fix Auto And Diesel Service, Ext. 111 +14378729019" [ref=f2e1295]:
+                        - generic [ref=f2e1296]: HABITAMU AGIDEW - Fwd Rapid Fix Auto And Diesel Service, Ext. 111
+                        - generic [ref=f2e1297]: "+14378729019"
+                      - cell "In · 2m 56s · Accepted" [ref=f2e1298]
+                      - cell "Offline / GBP" [ref=f2e1300]
+                      - cell "—" [ref=f2e1302]
+                      - cell "—" [ref=f2e1303]
+                      - cell "Qualified" [ref=f2e1304]
+                    - row [ref=f2e1305] [cursor=pointer]:
+                      - cell [ref=f2e1306]
+                      - cell "Call" [ref=f2e1309]
+                      - cell "Nov 24, 11:10 AM" [ref=f2e1315]
+                      - cell "ADP +16783647908" [ref=f2e1316]:
+                        - generic [ref=f2e1317]: ADP
+                        - generic [ref=f2e1318]: "+16783647908"
+                      - cell "In · 44s · Accepted" [ref=f2e1319]
+                      - cell "Offline / GBP" [ref=f2e1321]
+                      - cell "—" [ref=f2e1323]
+                      - cell "—" [ref=f2e1324]
+                      - cell "—" [ref=f2e1325]
+                    - row [ref=f2e1326] [cursor=pointer]:
+                      - cell [ref=f2e1327]
+                      - cell "Call" [ref=f2e1330]
+                      - cell "Nov 24, 11:10 AM" [ref=f2e1336]
+                      - cell "ADP +16783647908" [ref=f2e1337]:
+                        - generic [ref=f2e1338]: ADP
+                        - generic [ref=f2e1339]: "+16783647908"
+                      - cell "In · 1m 17s · Accepted" [ref=f2e1340]
+                      - cell "Offline / GBP" [ref=f2e1342]
+                      - cell "—" [ref=f2e1344]
+                      - cell "—" [ref=f2e1345]
+                      - cell "Qualified" [ref=f2e1346]
+                    - row [ref=f2e1347] [cursor=pointer]:
+                      - cell [ref=f2e1348]
+                      - cell "Call" [ref=f2e1351]
+                      - cell "Nov 23, 4:56 PM" [ref=f2e1357]
+                      - cell "MR SHOWKOT KHAN +14166242295" [ref=f2e1358]:
+                        - generic [ref=f2e1359]: MR SHOWKOT KHAN
+                        - generic [ref=f2e1360]: "+14166242295"
+                      - cell "In · 4m 58s · Accepted" [ref=f2e1361]
+                      - cell "Offline / GBP" [ref=f2e1363]
+                      - cell "—" [ref=f2e1365]
+                      - cell "—" [ref=f2e1366]
+                      - cell "Qualified" [ref=f2e1367]
+                    - row [ref=f2e1368] [cursor=pointer]:
+                      - cell [ref=f2e1369]
+                      - cell "Call" [ref=f2e1372]
+                      - cell "Nov 23, 4:55 PM" [ref=f2e1378]
+                      - cell "MR SHOWKOT KHAN +14166242295" [ref=f2e1379]:
+                        - generic [ref=f2e1380]: MR SHOWKOT KHAN
+                        - generic [ref=f2e1381]: "+14166242295"
+                      - cell "In · 5m 29s · Accepted" [ref=f2e1382]
+                      - cell "Offline / GBP" [ref=f2e1384]
+                      - cell "—" [ref=f2e1386]
+                      - cell "—" [ref=f2e1387]
+                      - cell "Qualified" [ref=f2e1388]
+                    - row [ref=f2e1389] [cursor=pointer]:
+                      - cell [ref=f2e1390]
+                      - cell "Call" [ref=f2e1393]
+                      - cell "Nov 23, 1:23 PM" [ref=f2e1399]
+                      - cell "NADARAJAH SIVAK +19515919396" [ref=f2e1400]:
+                        - generic [ref=f2e1401]: NADARAJAH SIVAK
+                        - generic [ref=f2e1402]: "+19515919396"
+                      - cell "In · 2m 59s · Accepted" [ref=f2e1403]
+                      - cell "Offline / GBP" [ref=f2e1405]
+                      - cell "—" [ref=f2e1407]
+                      - cell "—" [ref=f2e1408]
+                      - cell "Qualified" [ref=f2e1409]
+                    - row [ref=f2e1410] [cursor=pointer]:
+                      - cell [ref=f2e1411]
+                      - cell "Call" [ref=f2e1414]
+                      - cell "Nov 20, 2:19 PM" [ref=f2e1420]
+                      - cell "77 AUTO PARTS . +19056607778" [ref=f2e1421]:
+                        - generic [ref=f2e1422]: 77 AUTO PARTS .
+                        - generic [ref=f2e1423]: "+19056607778"
+                      - cell "In · 3m 35s · Accepted" [ref=f2e1424]
+                      - cell "Offline / GBP" [ref=f2e1426]
+                      - cell "—" [ref=f2e1428]
+                      - cell "—" [ref=f2e1429]
+                      - cell "Qualified" [ref=f2e1430]
+                    - row [ref=f2e1431] [cursor=pointer]:
+                      - cell [ref=f2e1432]
+                      - cell "Call" [ref=f2e1435]
+                      - cell "Nov 20, 11:35 AM" [ref=f2e1441]
+                      - cell "RAHUL SAINI - Fwd Rapid Fix Auto And Diesel Service, Ext. 111 +14375592702" [ref=f2e1442]:
+                        - generic [ref=f2e1443]: RAHUL SAINI - Fwd Rapid Fix Auto And Diesel Service, Ext. 111
+                        - generic [ref=f2e1444]: "+14375592702"
+                      - cell "In · 3m 15s · Accepted" [ref=f2e1445]
+                      - cell "Offline / GBP" [ref=f2e1447]
+                      - cell "—" [ref=f2e1449]
+                      - cell "—" [ref=f2e1450]
+                      - cell "Qualified" [ref=f2e1451]
+                    - row [ref=f2e1452] [cursor=pointer]:
+                      - cell [ref=f2e1453]
+                      - cell "Call" [ref=f2e1456]
+                      - cell "Nov 20, 10:25 AM" [ref=f2e1462]
+                      - cell "Possible spam call +15874404004" [ref=f2e1463]:
+                        - generic [ref=f2e1464]: Possible spam call
+                        - generic [ref=f2e1465]: "+15874404004"
+                      - cell "In · 1m 14s · Accepted" [ref=f2e1466]
+                      - cell "Offline / GBP" [ref=f2e1468]
+                      - cell "—" [ref=f2e1470]
+                      - cell "—" [ref=f2e1471]
+                      - cell "Qualified" [ref=f2e1472]
+                - generic [ref=f2e1473]:
+                  - generic [ref=f2e1474]: Showing 1–50 of 105
+                  - generic [ref=f2e1475]:
+                    - button [disabled]
+                    - generic [ref=f2e1476]: Page 1 / 3
+                    - button [ref=f2e1477] [cursor=pointer]
+    - button "Open Baddy AI Chat" [ref=f2e1480] [cursor=pointer]
+  - alert [ref=f2e3]
+  - generic [aria-hidden] [ref=f2e1486]: Offline / GBP

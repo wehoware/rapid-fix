@@ -1,0 +1,115 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "Wehoware" [ref=e5] [cursor=pointer]:
+        - /url: /
+      - navigation [ref=e6]:
+        - link "Home" [ref=e8] [cursor=pointer]:
+          - /url: /
+        - link "Contact" [ref=e10] [cursor=pointer]:
+          - /url: /contact
+        - link "About" [ref=e12] [cursor=pointer]:
+          - /url: /about
+        - link "Login" [ref=e14] [cursor=pointer]:
+          - /url: /login
+  - main [ref=e15]:
+    - generic [ref=e18]:
+      - generic [ref=e19]:
+        - generic [ref=e20]:
+          - link "Wehoware" [ref=e21] [cursor=pointer]:
+            - /url: /
+          - paragraph [ref=e23]: The admin workspace for managing clients, content, CRM, and social media — all in one place.
+        - generic [ref=e24]:
+          - generic [ref=e30]:
+            - paragraph [ref=e31]: Secure access
+            - paragraph [ref=e32]: JWT-protected sessions with role-based permissions.
+          - generic [ref=e37]:
+            - paragraph [ref=e38]: Multi-tenant
+            - paragraph [ref=e39]: Switch between client workspaces in one click.
+        - paragraph [ref=e41]: © 2026 Wehoware Technologies. All rights reserved.
+      - generic [ref=e42]:
+        - generic [ref=e43]:
+          - heading "Welcome back" [level=1] [ref=e44]
+          - paragraph [ref=e45]: Sign in to access your dashboard
+        - generic [ref=e46]:
+          - generic [ref=e47]:
+            - text: Email Address
+            - textbox "Email Address" [ref=e49]:
+              - /placeholder: you@example.com
+          - generic [ref=e50]:
+            - generic [ref=e51]:
+              - generic [ref=e52]: Password
+              - link "Forgot password?" [ref=e53] [cursor=pointer]:
+                - /url: /forgot-password
+            - generic [ref=e54]:
+              - textbox "Password" [ref=e55]:
+                - /placeholder: ••••••••
+              - button "Show password" [ref=e56] [cursor=pointer]
+          - generic [ref=e60]:
+            - checkbox "Remember my email" [ref=e61] [cursor=pointer]
+            - checkbox [aria-hidden]
+            - generic [ref=e62] [cursor=pointer]: Remember my email
+          - button "Sign in" [ref=e63] [cursor=pointer]
+        - link "Back to home" [ref=e65] [cursor=pointer]:
+          - /url: /
+  - contentinfo [ref=e68]:
+    - generic [ref=e69]:
+      - generic [ref=e70]:
+        - generic [ref=e71]:
+          - heading "Wehoware" [level=3] [ref=e72]
+          - paragraph [ref=e73]: We architect, build, and scale software products and marketing systems that drive measurable growth for ambitious companies.
+          - generic [ref=e74]:
+            - link [ref=e75] [cursor=pointer]:
+              - /url: "#"
+            - link [ref=e78] [cursor=pointer]:
+              - /url: "#"
+            - link [ref=e81] [cursor=pointer]:
+              - /url: "#"
+            - link [ref=e85] [cursor=pointer]:
+              - /url: "#"
+        - generic [ref=e90]:
+          - heading "Quick Links" [level=3] [ref=e91]
+          - list [ref=e92]:
+            - listitem [ref=e93]:
+              - link "Home" [ref=e94] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=e95]:
+              - link "About Us" [ref=e96] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=e97]:
+              - link "Contact" [ref=e98] [cursor=pointer]:
+                - /url: /contact
+        - generic [ref=e99]:
+          - heading "Our Services" [level=3] [ref=e100]
+          - list [ref=e101]:
+            - listitem [ref=e102]:
+              - link "Web Development" [ref=e103] [cursor=pointer]:
+                - /url: /contact
+            - listitem [ref=e104]:
+              - link "Mobile Apps" [ref=e105] [cursor=pointer]:
+                - /url: /contact
+            - listitem [ref=e106]:
+              - link "Cloud & DevOps" [ref=e107] [cursor=pointer]:
+                - /url: /contact
+            - listitem [ref=e108]:
+              - link "UI/UX Design" [ref=e109] [cursor=pointer]:
+                - /url: /contact
+            - listitem [ref=e110]:
+              - link "SEO & Marketing" [ref=e111] [cursor=pointer]:
+                - /url: /contact
+        - generic [ref=e112]:
+          - heading "Contact Us" [level=3] [ref=e113]
+          - list [ref=e114]:
+            - listitem [ref=e115]:
+              - generic [ref=e119]: 123 Tech Plaza, Suite 500San Francisco, CA 94105
+            - listitem [ref=e120]:
+              - link "+1 (234) 567-8900" [ref=e123] [cursor=pointer]:
+                - /url: tel:+12345678900
+            - listitem [ref=e124]:
+              - link "hello@wehoware.com" [ref=e128] [cursor=pointer]:
+                - /url: mailto:hello@wehoware.com
+      - generic [ref=e130]:
+        - paragraph [ref=e131]: © 2026 Wehoware Technologies. All rights reserved.
+        - link "Privacy Policy" [ref=e133] [cursor=pointer]:
+          - /url: /privacy-policy
+  - alert [ref=e134]
