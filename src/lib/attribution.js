@@ -128,6 +128,59 @@ function reportCallClick(anchor) {
   }
 }
 
+
+// Reports one pageview per SPA route change to the SaaS — the
+// top-of-funnel traffic signal. Same session token as tel: clicks, so
+// visitors join to clicks/leads deterministically server-side.
+function reportPageview() {
+  const attrib = getAttribution();
+  const payload = JSON.stringify({
+    client_id: CALL_CLICK_CLIENT_ID,
+    viewed_at: new Date().toISOString(),
+    path: window.location.pathname + window.location.search,
+    referrer: document.referrer || null,
+    session_token: getSessionToken(),
+    gclid: attrib.gclid || null,
+    gbraid: attrib.gbraid || null,
+    wbraid: attrib.wbraid || null,
+    utm_source: attrib.utm_source || null,
+    utm_medium: attrib.utm_medium || null,
+    utm_campaign: attrib.utm_campaign || null,
+    utm_term: attrib.utm_term || null,
+    utm_content: attrib.utm_content || null,
+  });
+  const url = `${CALL_CLICK_API_BASE}/api/public/pageviews`;
+  try {
+    fetch(url, { method: "POST", body: payload, keepalive: true }).catch(() => {});
+  } catch {
+    // best-effort analytics
+  }
+}
+
+let lastPvPath = null;
+// Fires a pageview now and hooks SPA navigation (pushState/popstate).
+// Server dedupes same path+session inside 30s.
+export function initPageviewTracking() {
+  if (typeof window === "undefined") return;
+  const fire = () => {
+    const path = window.location.pathname + window.location.search;
+    if (path === lastPvPath) return;
+    lastPvPath = path;
+    reportPageview();
+  };
+  fire();
+  try {
+    const orig = window.history.pushState;
+    window.history.pushState = function (...args) {
+      orig.apply(this, args);
+      fire();
+    };
+    window.addEventListener("popstate", fire);
+  } catch {
+    // navigation hooks are best-effort — the initial ping already fired
+  }
+}
+
 // Delegated listener: any tap on a tel: link reports a call-intent click
 // (SaaS ingest + Meta pixel Contact + GTM dataLayer event). Mounted once
 // from <AttributionTracker /> in the root layout.
