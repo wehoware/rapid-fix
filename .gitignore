@@ -37,4 +37,4 @@ next-env.d.ts
 
 # test artifacts
 .playwright-mcp/
-*.png
+/calls-after-deploy.png
