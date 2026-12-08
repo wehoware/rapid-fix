@@ -15,7 +15,7 @@ const slides = [
     titleTag: "h1",
     title: "Keeping Your Fleet on the Road.",
     text: "Heavy-duty truck repair, in-house welding and fabrication, and diesel service under one roof. Fast turnaround that keeps your vehicles earning.",
-    cta: { label: "Fleet Services", href: "/services" },
+    cta: { label: "Book a Service", href: "/request" },
   },
   {
     image: "/assets/img/hero/auto-care-bay.jpg",
@@ -24,7 +24,7 @@ const slides = [
     titleTag: "h2",
     title: "Drive In. Drive Out Confident.",
     text: "Diagnostics, engine work, brakes, tires and everything in between — for every make and model. Book a visit and we'll get it sorted.",
-    cta: { label: "Book a Service", href: "/contact" },
+    cta: { label: "Book a Service", href: "/request" },
   },
 ];
 

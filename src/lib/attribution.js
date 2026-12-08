@@ -181,6 +181,28 @@ export function initPageviewTracking() {
   }
 }
 
+// Delegated listener: any tap on a link to the booking form (/request)
+// reports a booking-intent click into the same ingest pipeline. The href
+// distinguishes it from tel: clicks on the SaaS side — no schema change.
+// Mounted once from <AttributionTracker />.
+export function initRequestClickTracking() {
+  if (typeof document === "undefined") return;
+  document.addEventListener("click", (event) => {
+    const anchor = event.target?.closest?.('a[href*="/request"]');
+    if (!anchor) return;
+    // Skip the bare nav of someone already on /request — clicking inside
+    // the form page itself isn't a fresh booking-intent signal.
+    if (window.location.pathname.startsWith("/request")) return;
+    reportCallClick(anchor);
+    try {
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({ event: "booking_click", attribution: getAttribution() });
+    } catch {
+      // ignore
+    }
+  });
+}
+
 // Delegated listener: any tap on a tel: link reports a call-intent click
 // (SaaS ingest + Meta pixel Contact + GTM dataLayer event). Mounted once
 // from <AttributionTracker /> in the root layout.
