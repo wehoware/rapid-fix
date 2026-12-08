@@ -9,6 +9,7 @@ import ProcessArea from "@/components/ProcessArea";
 import SubscribeTwo from "@/components/SubscribeTwo";
 import Testimonials from "@/components/Testimonials";
 import Preloader from "@/helper/Preloader";
+import AosInit from "@/helper/AosInit";
 
 export const metadata = {
   title: "About Us | RapidFix - Auto & Diesel Repair Specialists",
@@ -50,6 +51,7 @@ const page = () => {
 
       {/* Footer Area */}
       <FooterArea />
+    <AosInit />
     </>
   );
 };

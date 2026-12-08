@@ -2,6 +2,7 @@ import ServiceDetailClient from "@/components/ServiceDetailClient";
 import JsonLd from "@/components/JsonLd";
 import { SITE_URL } from "@/lib/site";
 import { fetchServiceBySlug } from "@/lib/servicesApi";
+import AosInit from "@/helper/AosInit";
 
 export async function generateMetadata({ params }) {
   const { slug } = await params;
@@ -74,6 +75,7 @@ export default async function ServiceDetailPage({ params }) {
         ]}
       />
       <ServiceDetailClient initialData={service} />
+    <AosInit />
     </>
   );
 }

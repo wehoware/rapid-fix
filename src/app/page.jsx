@@ -15,6 +15,7 @@ import Subscribe from "@/components/Subscribe.jsx";
 import CTAArea from "@/components/CTAArea.jsx";
 import Counter from "@/components/Counter.jsx";
 import TruckServices from "@/components/TruckServices";
+import AosInit from "@/helper/AosInit";
 
 export const metadata = {
   title: "RapidFix | Auto & Diesel Repair in Scarborough, ON",
@@ -116,6 +117,7 @@ const page = () => {
 
       {/* Footer Area */}
       <FooterArea />
+    <AosInit />
     </>
   );
 };

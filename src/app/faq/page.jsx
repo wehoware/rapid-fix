@@ -6,6 +6,7 @@ import FooterArea from "@/components/FooterArea";
 import Header from "@/components/Header";
 import SubscribeTwo from "@/components/SubscribeTwo";
 import Preloader from "@/helper/Preloader";
+import AosInit from "@/helper/AosInit";
 
 export const metadata = {
   title: "FAQ | RapidFix - Auto & Diesel Repair Specialists",
@@ -31,6 +32,7 @@ const page = () => {
       <FaqArea />
       <SubscribeTwo />
       <FooterArea />
+    <AosInit />
     </>
   );
 };

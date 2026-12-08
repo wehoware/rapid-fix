@@ -2,6 +2,7 @@ import BlogDetailClient from "@/components/BlogDetailClient";
 import JsonLd from "@/components/JsonLd";
 import { SITE_URL } from "@/lib/site";
 import { fetchBlogBySlug } from "@/lib/blogsApi";
+import AosInit from "@/helper/AosInit";
 
 export async function generateMetadata({ params }) {
   const { slug } = await params;
@@ -69,6 +70,7 @@ export default async function BlogSlugPage({ params }) {
         ]}
       />
       <BlogDetailClient initialData={blog} />
+    <AosInit />
     </>
   );
 }

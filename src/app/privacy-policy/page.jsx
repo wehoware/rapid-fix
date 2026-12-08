@@ -4,6 +4,7 @@ import Header from "@/components/Header";
 import Subscribe from "@/components/Subscribe";
 import Preloader from "@/helper/Preloader";
 import styles from "./privacy.module.scss";
+import AosInit from "@/helper/AosInit";
 
 export const metadata = {
   title: "Privacy Policy | RapidFix",
@@ -225,6 +226,7 @@ const page = () => {
 
       {/* Footer Area */}
       <FooterArea />
+    <AosInit />
     </>
   );
 };

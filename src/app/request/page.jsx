@@ -6,6 +6,7 @@ import Header from "@/components/Header";
 import ServiceRequestForm from "@/components/ServiceRequestForm";
 import Subscribe from "@/components/Subscribe";
 import Preloader from "@/helper/Preloader";
+import AosInit from "@/helper/AosInit";
 
 export const metadata = {
   title: "Request a Quote | RapidFix - 112 Sinnott Rd, Scarborough",
@@ -55,6 +56,7 @@ const page = () => {
 
       {/* Footer Area */}
       <FooterArea />
+    <AosInit />
     </>
   );
 };

@@ -333,3 +333,10 @@ img { max-width: 100%; height: auto; }
 .need-help-link:hover {
   color: var(--theme-color, #E8092E) !important;
 }
+
+/* Hydration-safe AOS: pre-hide animated elements exactly the way .aos-init
+   does, so deferring Aos.init() past React hydration causes no flash of
+   visible content. Once AOS initializes it takes over via its own classes. */
+[data-aos]:not(.aos-init):not(.aos-animate) {
+  opacity: 0;
+}

@@ -7,6 +7,7 @@ import Preloader from "@/helper/Preloader";
 import JsonLd from "@/components/JsonLd";
 import { breadcrumbSchema } from "@/lib/schemas";
 import { fetchBlogsList } from "@/lib/blogsApi";
+import AosInit from "@/helper/AosInit";
 
 export const metadata = {
   title: "Blog | RapidFix - Auto & Diesel Repair Tips",
@@ -46,6 +47,7 @@ const page = async () => {
 
       {/* Footer Area */}
       <FooterArea />
+    <AosInit />
     </>
   );
 };
