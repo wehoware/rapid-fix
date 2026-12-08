@@ -16,7 +16,10 @@ const FooterArea = () => {
                   Straightforward auto and diesel repair in Scarborough. Fair prices, quality work, and most repairs backed by a 12-month / 20,000 km warranty.
                 </p>
                 <div className="social-btn style3">
-                  <Link href="https://www.instagram.com/p/DaEkC23v6Tq/?igsh=bXc2enk0bnVxcWJm" target="_blank" rel="noopener noreferrer" tabIndex={-1}>
+                  <Link href="https://www.facebook.com/people/RapidFix-Auto-Diesel-Repair/61592189962256/" target="_blank" rel="noopener noreferrer" tabIndex={-1} aria-label="RapidFix on Facebook">
+                    <i className="fab fa-facebook-f" />
+                  </Link>
+                  <Link href="https://www.instagram.com/p/DaEkC23v6Tq/?igsh=bXc2enk0bnVxcWJm" target="_blank" rel="noopener noreferrer" tabIndex={-1} aria-label="RapidFix on Instagram">
                     <i className="fab fa-instagram" />
                   </Link>
                 </div>

@@ -59,7 +59,10 @@ const localBusinessSchema = {
     closes: "18:00",
   },
   priceRange: "$$",
-  sameAs: ["https://www.instagram.com/p/DaEkC23v6Tq/"],
+  sameAs: [
+      "https://www.facebook.com/people/RapidFix-Auto-Diesel-Repair/61592189962256/",
+      "https://www.instagram.com/p/DaEkC23v6Tq/",
+    ],
 };
 
 const page = () => {
