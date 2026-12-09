@@ -61,9 +61,6 @@ const page = () => {
         .rf-points .rf-ico { width: 34px; height: 34px; border-radius: 8px; background: #eaf4ec; color: #1f9d55; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
         .rf-points strong { display: block; font-size: 14.5px; color: #14253a; margin-bottom: 2px; }
         .rf-points span { font-size: 13px; color: #5b6b7e; line-height: 1.45; }
-        .rf-steps { counter-reset: step; display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
-        .rf-steps li { display: flex; gap: 12px; align-items: flex-start; font-size: 13.5px; color: #41546a; line-height: 1.5; }
-        .rf-steps li::before { counter-increment: step; content: counter(step); width: 24px; height: 24px; border-radius: 50%; background: #101c2c; color: #fff; font-size: 12.5px; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 1px; }
         .rf-shopcard { margin-top: 22px; background: #101c2c; color: #dfe7f0; border-radius: 12px; padding: 18px 20px; font-size: 13.5px; line-height: 1.75; }
         .rf-shopcard strong { color: #fff; display: block; font-size: 14.5px; margin-bottom: 5px; }
         .rf-shopcard a { color: #ffb4ad; font-weight: 700; text-decoration: none; font-size: 15px; }
@@ -117,13 +114,6 @@ const page = () => {
                   <div><strong>Fast turnaround</strong><span>Same-day service available for most repairs. We know you need your vehicle back.</span></div>
                 </li>
               </ul>
-
-              <h2>What happens after you submit</h2>
-              <ol className="rf-steps">
-                <li>We review your request and check availability, usually within business hours the same day.</li>
-                <li>You get a clear quote by phone or email, with honest advice about what your vehicle actually needs.</li>
-                <li>You decide. No pressure, no obligation. Book only if the quote works for you.</li>
-              </ol>
 
               <div className="rf-shopcard">
                 <strong>RapidFix Auto &amp; Diesel Service</strong>
