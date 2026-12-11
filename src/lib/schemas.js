@@ -28,8 +28,8 @@ export const FAQ_ITEMS = [
     a: "Repair times vary depending on the service needed. Routine maintenance like oil changes typically take 30-60 minutes, while more complex repairs may take a few hours to a full day. We always provide accurate time estimates and keep you informed throughout the process.",
   },
   {
-    q: "Do you offer warranty on your services?",
-    a: "Yes! We stand behind our work with comprehensive warranties on parts and labor. Most repairs come with a 12-month or 20,000 km warranty, giving you peace of mind and assurance in the quality of our service.",
+    q: "Do I need an appointment, or can I walk in?",
+    a: "Walk-ins are always welcome. For urgent problems we do our best to get you in the same day — booking ahead guarantees your spot and shortens the wait. Call or request a quote online and we will confirm a time right away.",
   },
 ];
 

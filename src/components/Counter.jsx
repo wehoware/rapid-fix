@@ -76,24 +76,6 @@ const Counter = () => {
                       </div>
                     </div>
                   </div>
-                  <div className="col-sm-6 col-lg-auto">
-                    <div className="counter-card">
-                      <div className="media-body">
-                        <h2 className="counter-card_number">
-                          {countersVisible && (
-                            <span className="counter-number">
-                              <CountUp delay={0} start={0} end={12} />
-                              -Month
-                            </span>
-                          )}
-                        </h2>
-                        <p className="counter-card_text">Repair Warranty</p>
-                      </div>
-                      <div className="counter-card_icon">
-                        <Image src="/assets/img/icon/counter-icon_1-4.svg" width={40} height={40} alt="Fixturbo" />
-                      </div>
-                    </div>
-                  </div>
                 </div>
               </div>
             </div>
@@ -117,7 +99,7 @@ const Counter = () => {
                     </li>
                     <li>
                       <i className="fas fa-check" />
-                      12-Month / 20,000 km Warranty
+                      Honest Advice — Only What You Need
                     </li>
                   </ul>
                 </div>

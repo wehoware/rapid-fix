@@ -2,7 +2,7 @@
 
 > Expert auto and diesel repair shop in Scarborough, Ontario. Brakes, diagnostics, fleet maintenance, vehicle maintenance, diesel repair and Safety Standards Certificate (SSC) inspections — fast, honest, and affordable service at 112 Sinnott Rd, Scarborough, ON M1L 4S6.
 
-RapidFix Auto is a full-service auto repair shop serving Scarborough and the Greater Toronto Area. We service all vehicle types — cars, trucks, and diesel vehicles — for both personal and commercial/fleet customers. Most repairs are covered by a 12-month / 20,000 km warranty on parts and labour.
+RapidFix Auto is a full-service auto repair shop serving Scarborough and the Greater Toronto Area. We service all vehicle types — cars, trucks, and diesel vehicles — for both personal and commercial/fleet customers.
 
 ## Services
 
@@ -18,7 +18,7 @@ RapidFix Auto is a full-service auto repair shop serving Scarborough and the Gre
 - [Request a quote / book service](https://www.rapidfixauto.ca/request/): Online service and appointment request form.
 - [Services overview](https://www.rapidfixauto.ca/services/): Full service catalogue.
 - [About us](https://www.rapidfixauto.ca/about/): Shop history, team and certifications.
-- [FAQ](https://www.rapidfixauto.ca/faq/): Answers about vehicles serviced, repair times and warranty.
+- [FAQ](https://www.rapidfixauto.ca/faq/): Answers about vehicles serviced, repair times and appointments.
 - [Contact](https://www.rapidfixauto.ca/contact/): Phone, address, hours and map.
 - [Blog](https://www.rapidfixauto.ca/blog/): Auto repair tips and guides.
 - [Privacy policy](https://www.rapidfixauto.ca/privacy-policy/)

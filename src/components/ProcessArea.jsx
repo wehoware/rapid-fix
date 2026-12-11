@@ -51,8 +51,8 @@ const ProcessArea = () => {
               </div>
               <h4 className="process-card-title">Repair & Quality Check</h4>
               <p className="process-card-text">
-                We fix it right, road-test it, and back the work with our
-                12-month / 20,000 km warranty.
+                We fix it right, road-test it, and explain exactly what was
+                done before you drive away.
               </p>
             </div>
           </div>

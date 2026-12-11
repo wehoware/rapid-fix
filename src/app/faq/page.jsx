@@ -11,10 +11,10 @@ import AosInit from "@/helper/AosInit";
 export const metadata = {
   title: "FAQ | RapidFix - Auto & Diesel Repair Specialists",
   description:
-    "Find answers to frequently asked questions about auto repair, diesel repair, maintenance schedules, warranties, and more at RapidFix.",
+    "Find answers to frequently asked questions about auto repair, diesel repair, maintenance schedules, appointments, and more at RapidFix.",
   alternates: { canonical: "/faq/" },
-  openGraph: { title: "FAQ | RapidFix - Auto & Diesel Repair Specialists", description: "Answers about auto repair, diesel repair, maintenance schedules, and warranties at RapidFix.", url: "/faq/" },
-  twitter: { card: "summary_large_image", title: "FAQ | RapidFix - Auto & Diesel Repair Specialists", description: "Answers about auto repair, diesel repair, maintenance schedules, and warranties at RapidFix." },
+  openGraph: { title: "FAQ | RapidFix - Auto & Diesel Repair Specialists", description: "Answers about auto repair, diesel repair, maintenance schedules, and appointments at RapidFix.", url: "/faq/" },
+  twitter: { card: "summary_large_image", title: "FAQ | RapidFix - Auto & Diesel Repair Specialists", description: "Answers about auto repair, diesel repair, maintenance schedules, and appointments at RapidFix." },
 };
 
 const page = () => {

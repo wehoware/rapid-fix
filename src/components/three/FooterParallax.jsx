@@ -20,7 +20,6 @@ const footerLinks = {
   ],
   Support: [
     { label: "FAQs", href: "/contact" },
-    { label: "Warranty", href: "/contact" },
     { label: "Privacy Policy", href: "/contact" },
     { label: "Terms of Service", href: "/contact" },
   ],

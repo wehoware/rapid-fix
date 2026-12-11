@@ -103,7 +103,7 @@ const FaqArea = () => {
                     aria-controls="collapse-3"
                   >
                     {" "}
-                    Do you offer warranty on your services?
+                    Do I need an appointment, or can I walk in?
                   </button>
                 </div>
                 <div
@@ -114,7 +114,7 @@ const FaqArea = () => {
                 >
                   <div className="accordion-body">
                     <p className="faq-text">
-                      Yes! We stand behind our work with comprehensive warranties on parts and labor. Most repairs come with a 12-month or 20,000 km warranty, giving you peace of mind and assurance in the quality of our service.
+                      Walk-ins are always welcome. For urgent problems we do our best to get you in the same day — booking ahead guarantees your spot and shortens the wait. Call or request a quote online and we will confirm a time right away.
                     </p>
                   </div>
                 </div>

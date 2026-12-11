@@ -17,7 +17,7 @@ const whyChooseUs = [
   { icon: "fa-shield-alt", title: "Certified Quality", desc: "ASE-certified technicians using OEM-grade parts for every repair." },
   { icon: "fa-clock", title: "Fast Turnaround", desc: "Most repairs completed same-day so you get back on the road quickly." },
   { icon: "fa-tags", title: "Transparent Pricing", desc: "No hidden fees — upfront quotes and detailed breakdowns before any work." },
-  { icon: "fa-award", title: "Warranty Backed", desc: "12-month / 12,000-mile warranty on all repairs for peace of mind." },
+  { icon: "fa-comments", title: "Straight Answers", desc: "Clear explanations of what your vehicle needs — and what it does not — before any work begins." },
   { icon: "fa-hand-holding-heart", title: "Customer First", desc: "Honest advice and personalized care for every vehicle that comes in." },
   { icon: "fa-microscope", title: "Advanced Diagnostics", desc: "State-of-the-art equipment to pinpoint issues accurately the first time." },
 ];
@@ -440,7 +440,7 @@ export default function AboutParallax() {
                   lineHeight: 1,
                 }}
               >
-                12-Mo
+                500+
               </div>
               <div
                 style={{
@@ -451,7 +451,7 @@ export default function AboutParallax() {
                   marginTop: "2px",
                 }}
               >
-                Repair Warranty
+                Happy Customers
               </div>
             </div>
           </div>

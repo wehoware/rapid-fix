@@ -13,7 +13,7 @@ const FooterArea = () => {
               <div className="widget footer-widget widget-about">
                 <h3 className="widget_title">About Us</h3>
                 <p className="footer-text mb-30">
-                  Straightforward auto and diesel repair in Scarborough. Fair prices, quality work, and most repairs backed by a 12-month / 20,000 km warranty.
+                  Straightforward auto and diesel repair in Scarborough. Fair prices, quality work, and honest advice on every job.
                 </p>
                 <div className="social-btn style3">
                   <Link href="https://www.facebook.com/people/RapidFix-Auto-Diesel-Repair/61592189962256/" target="_blank" rel="noopener noreferrer" tabIndex={-1} aria-label="RapidFix on Facebook">
